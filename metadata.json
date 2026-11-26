@@ -1,0 +1,6 @@
+{
+  "name": "AVRUPA MENAJERİ",
+  "description": "20 Avrupa ligi, 320 kulüp, 2D kuş bakışı canlı maç simülasyonu, transfer pazarı ve Avrupa kupalarıyla kapsamlı mobil futbol menajerlik oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
